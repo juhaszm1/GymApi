@@ -118,17 +118,17 @@ namespace GymApi.Controllers
 
                 if (lesson == null)
                 {
-                    return StatusCode(404, new { message = "Nincs ilyen óra.", result = "" });
+                    return StatusCode(404, new { message = "nincs ilyen", result = "" });
                 }
 
                 _context.Lessons.Remove(lesson);
                 await _context.SaveChangesAsync();
 
-                return StatusCode(200, new { message = "Az óra sikeresen törölve.", result = lesson });
+                return StatusCode(200, new { message = "sikeres torles", result = lesson });
             }
             catch (Exception ex)
             {
-                return StatusCode(400, new { message = "Hiba történt az óra törlésekor.", result = ex.Message });
+                return StatusCode(400, new { message = "hiba tortent", result = ex.Message });
             }
         }
     }
