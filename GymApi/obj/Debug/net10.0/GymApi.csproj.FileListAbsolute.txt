@@ -139,3 +139,4 @@ C:\Users\juhaszm\source\repos\GymApi\GymApi\bin\Debug\net10.0\ru\Microsoft.CodeA
 C:\Users\juhaszm\source\repos\GymApi\GymApi\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 C:\Users\juhaszm\source\repos\GymApi\GymApi\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 C:\Users\juhaszm\source\repos\GymApi\GymApi\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\juhaszm\source\repos\GymApi\GymApi\obj\Debug\net10.0\GymApi.sourcelink.json
