@@ -108,5 +108,28 @@ namespace GymApi.Controllers
                 return StatusCode(400, new { message = "nemsikerult modositani", result = ex.Message });
             }
         }
+
+        [HttpDelete("deleteLesson")]
+        public async Task<IActionResult> DeleteLesson(Guid id)
+        {
+            try
+            {
+                var lesson = await _context.Lessons.FirstOrDefaultAsync(x => x.Id == id);
+
+                if (lesson == null)
+                {
+                    return StatusCode(404, new { message = "Nincs ilyen óra.", result = "" });
+                }
+
+                _context.Lessons.Remove(lesson);
+                await _context.SaveChangesAsync();
+
+                return StatusCode(200, new { message = "Az óra sikeresen törölve.", result = lesson });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(400, new { message = "Hiba történt az óra törlésekor.", result = ex.Message });
+            }
+        }
     }
 }
